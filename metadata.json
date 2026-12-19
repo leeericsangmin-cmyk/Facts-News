@@ -1,0 +1,8 @@
+{
+  "name": "Public News Dashboard (Final)",
+  "description": "A modern, responsive, minimalist newspaper-style dashboard displaying curated global news categorized into major topics with structured 5 W\u0027s and 1 H summaries.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

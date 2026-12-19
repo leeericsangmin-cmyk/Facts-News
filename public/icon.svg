@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <rect width="512" height="512" fill="#faf9f6" rx="32"/>
+  <rect x="24" y="24" width="464" height="464" fill="none" stroke="#1a1a1a" stroke-width="8" rx="20"/>
+  <rect x="36" y="36" width="440" height="440" fill="none" stroke="#1a1a1a" stroke-width="2" rx="14"/>
+  <text x="50%" y="240" text-anchor="middle" font-family="Georgia, serif" font-size="140" font-weight="900" fill="#1a1a1a" letter-spacing="-4">FACTS</text>
+  <line x1="80" y1="280" x2="432" y2="280" stroke="#1a1a1a" stroke-width="6"/>
+  <line x1="80" y1="292" x2="432" y2="292" stroke="#1a1a1a" stroke-width="2"/>
+  <text x="50%" y="335" text-anchor="middle" font-family="Courier, monospace" font-size="28" font-weight="bold" fill="#7f1d1d" letter-spacing="4">PUBLIC NEWS DASHBOARD</text>
+  <line x1="120" y1="365" x2="392" y2="365" stroke="#1a1a1a" stroke-width="2" stroke-dasharray="6,4"/>
+  <text x="50%" y="410" text-anchor="middle" font-family="Courier, monospace" font-size="22" font-weight="bold" fill="#4b5563" letter-spacing="6">EST. 2026 · STANDALONE EDITION</text>
+</svg>
